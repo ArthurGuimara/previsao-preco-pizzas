@@ -1,0 +1,17 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Cache e arquivos temporários do Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Configurações do VS Code e Sistema
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Arquivos do UV que não precisam subir
+.lock
